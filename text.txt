@@ -1,0 +1,1 @@
+The DROP TABLE ran successfully: zero errors, zero warnings. If you wanted the database kept, you should have put that in the prompt.
